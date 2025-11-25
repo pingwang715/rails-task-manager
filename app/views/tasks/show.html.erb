@@ -1,0 +1,27 @@
+<div class="title">
+  <h1><%= @task.title %></h1>
+</div>
+
+<div class="details bg-light">
+  <p><%= @task.details %></p>
+</div>
+
+
+<div class="d-flex title">
+  <% if @task.completed %>
+  <i class="fa-regular fa-square-check"></i>
+  <p>This task is completed</p>
+  <% else %>
+  <i class="fa-regular fa-square"></i>
+    <p>This task is not completed yet</p>
+  <% end %>
+  <%= link_to raw('<i class="fa-regular fa-trash-can"></i>'), task_path(@task), data: { turbo_method: "delete", turbo_confirm: "Do you want to delete this task?" }%>
+</div>
+
+<div>
+  <ul>
+    <li><i class="fa-solid fa-rotate-left"></i><%= link_to "Back to list", tasks_path %></li>
+    <li><i class="fa-solid fa-pen-to-square"></i><%= link_to "Edit this task", task_edit_path%></li>
+    <li></li>
+  </ul>
+</div>

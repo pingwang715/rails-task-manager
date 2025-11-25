@@ -13,3 +13,25 @@
  *= require_tree .
  *= require_self
  */
+ ul {
+  list-style: none;
+  padding-inline-start: 0px;
+  padding-left: 0px;
+ }
+
+ .title {
+  padding-left: 32px;
+  padding-top: 32px;
+ }
+
+ .button {
+  padding-left: 32px;
+ }
+
+ .form {
+  padding-left: 32px;
+ }
+
+ .details {
+  padding-left: 32px;
+ }
